@@ -78,6 +78,22 @@ feat(schema)!: rename calendar targets
 BREAKING CHANGE: `targets` is now `calendars` in instance.json
 ```
 
+## Signed commits
+
+`main` accepts **signed commits only**. Please sign every commit in your pull
+request with an SSH or GPG key that is registered as a signing key in your
+GitHub account, so that GitHub shows it as *Verified*. For example, with SSH:
+
+```shell
+git config --global gpg.format ssh
+git config --global user.signingkey ~/.ssh/id_ed25519.pub
+git config --global commit.gpgsign true
+```
+
+See GitHub's guide on
+[signing commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits).
+Squash merges made on GitHub are signed by GitHub automatically.
+
 ## GitHub Actions
 
 If you change workflows:

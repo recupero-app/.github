@@ -9,6 +9,7 @@
 ## Checklist
 
 - [ ] The title follows Conventional Commits with a scope, e.g. `fix(worker): …`
+- [ ] All commits are signed and shown as *Verified*
 - [ ] Tests are added or updated where it makes sense
 - [ ] Documentation is updated where needed
 - [ ] Breaking changes are marked with `!` and explained above
